@@ -2,6 +2,8 @@
 
 Плагин подключает ESP32-контроллеры DOMRAEM и другие контроллеры с прошивкой WLED к intraHouse. Он работает по локальному JSON API, без MQTT и дополнительных npm-пакетов. Для каждого контроллера настраивается отдельный экземпляр плагина.
 
+**Каналы Nagaev Project** · [MAX](https://max.ru/channel_nagaevproject) · [Telegram](https://t.me/nagaevproject)
+
 ## Что понадобится
 
 - Работающий контроллер WLED, подключённый к сети.
